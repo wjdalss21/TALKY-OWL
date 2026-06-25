@@ -15,7 +15,7 @@ const pretendard = localFont({
 
 export const metadata: Metadata = {
   title: '말해부엉',
-  description: 'AI 갈등 조정 판결 서비스',
+  description: 'AI 갈등조정 판결 서비스',
   icons: {
     icon: '/images/common/favicon.svg',
   },
